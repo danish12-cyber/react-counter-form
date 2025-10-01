@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/danish12-cyber/react-counter-form.git/static/css/main.a12e646b.css",
+    "main.js": "/danish12-cyber/react-counter-form.git/static/js/main.7f7b12fd.js",
+    "index.html": "/danish12-cyber/react-counter-form.git/index.html",
+    "main.a12e646b.css.map": "/danish12-cyber/react-counter-form.git/static/css/main.a12e646b.css.map",
+    "main.7f7b12fd.js.map": "/danish12-cyber/react-counter-form.git/static/js/main.7f7b12fd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a12e646b.css",
+    "static/js/main.7f7b12fd.js"
+  ]
+}
